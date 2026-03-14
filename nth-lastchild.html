@@ -1,0 +1,32 @@
+<!--here we used pseudo class selector {"first-child & second-child"}-->
+<html>
+
+<head>
+    <title>pseudo class selectors</title>
+    <style>
+        p:nth-last-child(2){
+            background-color:whitesmoke;
+            color: yellow;
+        }
+        p:nth-last-child(2n){
+            background-color: maroon;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <p>this is first p of div</p>
+        <p>this is second p of div</p>
+        <p>this is third p of div</p>
+    </div>
+    <div>
+        <p>this is first p of div</p>
+        <p>this is second p of div</p>
+        <!-- <h1>this is 2nd from last</h1> -->
+        <p>this is third p of div</p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!--this is pseudo element selector-->
+
+<html>
+    <head><title>Pseudo</title></head>
+    <style>
+        h2::first-letter{
+            text-transform: uppercase;
+            color: red;
+        }
+        .firstp::first-line{
+            color: aqua;
+            text-transform: uppercase;
+            font-size: 25px;
+        }
+        .firsth2::before{
+            content: "hello brother"" ";
+            background-color: burlywood;
+        }
+        #secondh2::after{
+            content: "hello brother";
+            background: burlywood;
+        }
+        .selection::selection{
+            background-color: black;
+            color: red;
+        }
+    </style>
+    <body>
+        <h1>This is pseudo Element Selector</h1>
+        <h2 class="firsth2">this is first h1</h2>
+        <h2 id="secondh2">this is second h1</h2>
+        <h2>this is third h1</h2>
+        <h2>this is fourth h1</h2>
+        <p class="firstp">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quos vel molestias voluptatem. Saepe laborum deserunt repellat omnis eum ipsum numquam ut, exercitationem vel qui vitae magnam nihil voluptas? Soluta, alias!
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quos vel molestias voluptatem. Saepe laborum deserunt repellat omnis eum ipsum numquam ut, exercitationem vel qui vitae magnam nihil voluptas? Soluta, alias!
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quos vel molestias voluptatem. Saepe laborum deserunt repellat omnis eum ipsum numquam ut, exercitationem vel qui vitae magnam nihil voluptas? Soluta, alias!</p>
+        <p class="selection">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laborum provident maiores officia nemo velit similique ex esse a ducimus nobis accusantium commodi deserunt nam, incidunt id numquam! Ex, cupiditate reiciendis.</p>
+        <p class="selection">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur, reprehenderit impedit. Reiciendis beatae nam, magnam unde incidunt, nihil libero dignissimos quo corrupti, optio totam cumque praesentium dolorum? Ea, dolor accusantium.</p>
+    </body>
+</html>

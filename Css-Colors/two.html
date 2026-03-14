@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <title>Css-Color</title>
+        <style>
+            .one{
+                background-color: hotpink;
+                height: 300px;
+                width: 300px;
+                font-size: 25px;
+                font-family: 'Times New Roman', Times, serif;
+                color:black;
+                /* text-decoration-thickness: 25px; */ /*it only works when we apply text-decoration-line; text-decoration-thickness:5px;*/
+                font-weight: 800;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .two{
+                background-color: gold;
+                height: 300px;
+                width: 300px;
+                font-size: 30px;
+                font-weight:800;
+                padding-left: 30px;    
+            }
+            .three{
+                background-color:teal;
+
+                height: 300px;
+                width: 300px;
+
+                font-size: 30px;
+                font-weight:800;
+                /* font-weight:bold; */
+
+                /* padding-left: 80px;    
+                padding-top: 100px; */
+
+                padding:100px 0px 0px 80px;  /*padding top right bottom left*/
+                box-sizing: border-box;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <div class="one">First</div><br>
+        <div class="two">Second</div><br> <!--here we used padding to change the direction of text
+        but it increases the total box size ---- to overcome we use box-size(content-box and border-box)-->
+        <div class="three">Third3</div><!--here we will use box-sizing to overcome box size issue-->
+    </body>
+</html>

@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>Pseudo-class-selectors</title>
+        <style>
+            input:required{
+                color: aqua;
+                background-color: black;
+            }
+            input:optional{
+                color: hotpink;
+                background-color: black;
+            }
+            input:read-only{
+                background-color: yellow;
+                color: red;
+            }
+            /* input:read-write{
+                color: whitesmoke;
+                background-color: teal;
+            } */
+        </style>
+    </head>
+    <body>
+        <h1>Pseudo-class-selectors</h1>
+        Name: <input type="text" required>
+        Email: <input type="text" required>
+        Password: <input type="text"><br><br><br><br>
+
+        Age: <input type="text" readonly><br>
+    </body>
+</html>

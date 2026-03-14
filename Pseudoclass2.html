@@ -1,0 +1,42 @@
+<!--this  is pseudo class selector raed-only and read-write  -->
+<html>
+    <head>
+        <title>Pseudo-class-selectors</title>
+        <style>
+            /* input:read-only{
+                background-color: yellow;
+                color: red;
+            } */
+            input:read-write{
+                color: whitesmoke;
+                background-color: teal;
+            }
+            input:valid{
+                color: white;
+                background-color: green;
+            }input:invalid{
+                color: white;
+                background-color:red;
+            }
+           input:disabled{
+            background-color: blue;
+            color: whitesmoke;
+           }
+        </style>
+    </head>
+    <body>
+        Age: <input type="text" readonly><br><br>
+        <!-- Number: <input type="text"> -->
+
+
+         <!--this is valid and invalid-->
+        Name: <input type="text" minlength="5">
+        email: <input type="text"><br><br><br><br><br><br><br>
+
+        <!--this is disabled--style will be applied to where we used disabled attribute -->
+        <form>
+            <input type="text"><br><br>
+            <input type="submit" disabled>
+        </form>
+    </body>
+</html>

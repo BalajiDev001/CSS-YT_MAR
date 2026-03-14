@@ -1,0 +1,31 @@
+<!--here we used pseudo class selector {"empty"}-->
+<html>
+    <head>
+        <title>pseudo class selectors</title>
+        <style>
+            textarea:empty{
+                background-color: hotpink;
+                
+            }
+            /* p:not(.first){
+                background-color: teal;
+                color: white;
+            } */
+             p.first{
+                background-color: teal;
+                color: white;
+             }
+        </style>
+    </head>
+    <body>
+        <form>
+            <p>this is empty </p>
+            <textarea>hello</textarea>
+            <textarea><div><p></p></div></textarea>
+            <textarea></textarea>
+            <p class="first">this is first paragraph1</p>
+            <p class="second">this is second paragraph2</p>
+            <p class="third">this is third paragraph3</p>
+        </form>
+    </body>
+</html>

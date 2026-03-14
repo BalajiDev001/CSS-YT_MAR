@@ -1,0 +1,79 @@
+<!--this is pseudo attribute selector-->
+<!--1.attribute
+2.attribute+value
+3.attribute ~= 
+4.attribute |=
+5.attribute ^=
+6.attribute $=
+7.attribute *=-->
+<html>
+
+<head>
+    <title>Attribute-Selector</title>
+    <style>
+        p[title="para"] {
+            font-size: 20px;
+            color: red;
+            background: black;
+        }
+
+        p[title="paragraph"] {
+            background-color: hotpink;
+            color: whitesmoke;
+            font-size: 20px;
+        }
+
+        p[title^="paras"] {
+            background-color: gold;
+            color: black;
+            font-size: 20px;
+        }
+
+        h2[title*="h2ele"] {
+            background-color: greenyellow;
+            color: black;
+            font-size: 20px;
+        }
+
+        p[title$=ends] {
+            background-color: black;
+            color: hotpink;
+            font-size: 20px;
+        }
+        p[title|="hyfun"]{
+            background-color: tan;
+            color: teal;
+            font-size: 20px;
+        }
+        p[title~="tilt"]{
+            background-color: orange;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This Is Attribute Selectors</h1>
+    <p title="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam deserunt tenetur numquam,
+        esse eos earum, et illo porro debitis ipsa quidem distinctio iste perspiciatis? Amet, quasi nobis! Ullam,
+        obcaecati. Corporis.</p>
+    <p title="paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Libero obcaecati temporibus aut ab
+        molestiae. Quidem quam, quod, qui expedita facilis impedit, numquam iste sed velit praesentium architecto ex.
+        Nisi, quasi.</p>
+    <p title="parasgmm">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe tenetur recusandae voluptatem
+        officia necessitatibus sequi! Iusto officiis voluptatum reprehenderit ipsa, accusantium itaque! Minus cupiditate
+        obcaecati rerum officiis delectus nisi quam!</p>
+    <h2 title="h2ele">This is h2 element</h2>
+    <p title="firstends"><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam quos dicta nulla aut quia
+            eligendi expedita, odit iusto harum enim odio repellendus. Quam placeat illo eaque dolorem quaerat iste
+            impedit!</b></p>
+    <p title="hyfun-anyname">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum, tenetur reiciendis? Ipsam illum, porro velit ab soluta similique odio quaerat, dignissimos minus dicta possimus, saepe modi eum molestiae sed? Repudiandae!</p>    
+    <p title="tilt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore molestias id deleniti dolores et non necessitatibus voluptas tempora illum quasi quisquam veritatis, impedit tempore laudantium consequuntur minima qui voluptate ipsa.</p>  
+    <p title="tilt ys">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore molestias id deleniti dolores et non necessitatibus voluptas tempora illum quasi quisquam veritatis, impedit tempore laudantium consequuntur minima qui voluptate ipsa.</p>    
+
+
+
+</body>
+
+</html>

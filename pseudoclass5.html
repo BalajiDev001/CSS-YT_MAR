@@ -1,0 +1,36 @@
+<!--here we used pseudo class selector {"first-child & second-child"}-->
+<html>
+
+<head>
+    <title>pseudo class selectors</title>
+    <style>
+        /* p:first-child{
+            background-color: hotpink;
+            color: black;
+        } */
+        /* p:last-child{
+            background-color:red;
+            color:white;
+         } */
+        body>p:last-of-type {
+            background-color: gold;
+            color: white;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <p>this is first body tag</p>
+    <div>
+        <p>this is first p of div</p>
+        <p>this is second p of div</p>
+    </div>
+    <div>
+        <p>this is first p of div</p>
+        <p>this is second p of div</p>
+    </div>
+    <p>this is last p of body</p>
+</body>
+
+</html>

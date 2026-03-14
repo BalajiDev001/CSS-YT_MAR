@@ -1,0 +1,63 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .transparent-btn {
+            background-color: transparent;  /* makes it transparent */
+            color: black;                  /* text color */
+            border: 2px solid black;       /* border */
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .transparent-btn:hover {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<button class="transparent-btn">Click Me</button>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .glass-btn {
+            padding: 12px 30px;
+            font-size: 18px;
+            color: white;
+            background: rgba(255, 255, 255, 0.1); /* transparent white */
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            backdrop-filter: blur(10px); /* glass blur */
+            -webkit-backdrop-filter: blur(10px);
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .glass-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(2.05);
+        }
+    </style>
+</head>
+<body>
+
+<button class="glass-btn">Glass Button</button>
+
+</body>
+</html>

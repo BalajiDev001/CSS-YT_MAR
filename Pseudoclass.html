@@ -1,0 +1,39 @@
+<html>
+
+<head>
+    <title>Pseudo-class-selectors</title>
+    <style>
+        p:hover {
+            background-color: black;
+            color: hotpink;
+            font-size: 30px;
+        }
+        <!--here-we-applying-styles-to-where-target-to-navigate-->
+        h1:target{
+            color:red;
+            background: yellow;
+        }
+        input:focus{
+            color: hotpink;
+            background-color: black;
+        }
+
+    </style>
+</head>
+
+<body>
+    <a href="#last">Last</a>
+    <p>This is paragraph1</p>
+    <h1 id="first">This is paragraph2</h1> <!--here we can use p tag also-->
+    <h1>This is paragraph2</h1>
+    <h1>This is paragraph2</h1>
+    <h1>This is paragraph2</h1>
+    <h1>This is paragraph2</h1>
+    <h1 id="last">This is paragraph2</h1>
+    <a href="#first">First</a><br><br><br>
+
+    Name: <input type="text" required>
+    Email: <input type="text" required>
+</body>
+
+</html>

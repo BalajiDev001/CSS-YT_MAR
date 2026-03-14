@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Css-Box-sizing</title>
+        <style>
+            #cb{
+                height: 200px;
+                width: 200px;
+                background-color: red;
+                padding: 20px;
+                box-sizing: content-box;
+                border: 10px solid greenyellow;
+            }
+            #bb{
+                height: 200px;
+                width: 200px;
+                background-color:skyblue;
+                padding: 20px;
+                box-sizing: border-box;
+                border: 10px double greenyellow;
+                /* border: 10px; */
+
+            }
+        </style>
+    </head>
+    <body>
+        <div id="cb">Content-Box</div><br>
+        <div id="bb">Border-Box</div>
+    </body>
+</html>

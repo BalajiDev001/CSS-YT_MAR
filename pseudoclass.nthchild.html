@@ -1,0 +1,34 @@
+<!--this is nth-child(1) here an+b formula used-->
+<!--here we used pseudo class selector {"first-child & second-child"}-->
+<html>
+
+<head>
+    <title>pseudo class selectors</title>
+    <style>
+        /* p:nth-child(2n+1) {
+            background-color: black;
+            color: white;
+        } */
+        body>p:nth-of-type(3n+1){
+            background-color: pink;
+            caret-color: goldenrod;
+        }
+    </style>
+</head>
+
+<body>
+    <p>this is first body tag</p>
+    <p>this is first body tag</p>
+    <p>this is first body tag</p>
+    <div>
+        <p>this is first p of div</p>
+        <p>this is second p of div</p>
+    </div>
+    <div>
+        <p>this is first p of div</p>
+        <p>this is second p of div</p>
+    </div>
+    <p>this is last p of body</p>
+</body>
+
+</html>

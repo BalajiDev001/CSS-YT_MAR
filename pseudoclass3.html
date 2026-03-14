@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>pseudo class selectors</title>
+        <style>
+            /* input:default+label{
+                background-color: teal;
+                color: azure;
+
+            } */
+            input:checked+label{
+                background-color: hotpink;
+                color: gold;
+            }
+            input:in-range{
+                background-color: greenyellow;
+            }
+            input:out-of-range{
+                background-color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+            <h1>Select Know Languages</h1>
+            <input type="checkbox" checked><label>Telugu</label>
+            <input type="checkbox"><label>hindi</label> <br>
+            <input type="checkbox" checked><label>english</label> 
+            <input type="checkbox" checked><label>tamil</label> <br>
+        </form>
+         <p>this is checked+label</p>
+            <input type="checkbox"><label>kannda</label> 
+            <input type="checkbox">
+            <label>malayalam</label> <br><br><br>
+            <p>this is in-range and out-of-range : min max</p>
+
+            <input type="number" min="250" max="1000">
+        <form>
+
+        </form>
+    </body>
+</html>

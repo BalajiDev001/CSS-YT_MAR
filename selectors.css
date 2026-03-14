@@ -1,0 +1,47 @@
+.row{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration-line:underline;
+    text-decoration-style:wavy;
+    text-decoration-color:rebeccapurple ; 
+}
+
+/* h5,h6{
+    color: brown;
+} */
+
+div > h5{
+    color: chartreuse;
+}
+
+/* child selectors direct&indirect ----------------- */ */
+ h4 > p{ 
+    color: hotpink;
+}
+
+
+/* h4 p{
+    color: hotpink;
+} */
+
+
+/* descendent selectors  ---------------*/
+
+
+/* div h5,h6{
+    color: red;
+} */
+
+
+/* //adjacent selectors -------------- h6 after h5 only one*/
+/* h5+h6{
+    color:gold
+} */
+
+/* general sibling selector */
+
+/* h5~h6{
+    color: rgb(300, 150, 7);
+    
+} */

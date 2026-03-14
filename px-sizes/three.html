@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>css-sizes</title>
+        <style>
+            .parent{
+                background-color:gold;
+                width: 1000px;
+            }
+            .c1{
+                font-size: 50px;
+                background-color:deeppink;
+                width:10em;
+                font-family:cursive;
+                /* font-size: 10em;  it didn't work because we used two font-size it will over ride previous one*/
+/*here rem (root element font-size &   em means current element font size**into em here c1 font is 50px and width is 10px so 50*10==500px*/
+            }
+        </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="c1">division1</div>
+            <div class="c2">division2</div>
+        </div>
+    </body>
+</html>
